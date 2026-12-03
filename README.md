@@ -7,8 +7,8 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Full Stack Developer
 --------------------
 
-* 🖥️  See my portfolio at [https://deadlinestudio.net/](http://d-web-lvutq.kinsta.page/)
-* ✉️  You can contact me at [info@deadlinestudio.net](mailto:info@deadlinestudio.net)
+* 🖥️  See my portfolio at [https://leroybruster.dev/](https://leroybruster.dev)
+* ✉️  You can contact me at [info@leroybruster.dev](mailto:info@leroybruster.dev)
 * 🚀  I'm currently working on [Deadline Studio](http://d-web-lvutq.kinsta.page/)
 * 🧠  I'm learning Always Learning C#, React, JS, Python
 * 🤝  I'm open to collaborating on Interesting Projects
